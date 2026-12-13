@@ -1,0 +1,147 @@
+provider_id,nation,region,county,postcode_outcode,ownership,corporate_group,appcc_member,price_published,price_min_gbp,price_max_gbp,individual_cremation,home_collection,farewell_room,services,verified_date
+UK-001,England,East Midlands,Derbyshire,DE21,independent,,False,True,40,225,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-002,England,East Midlands,Derbyshire,DE75,independent,,True,False,,,True,True,False,appcc_member;home_collection;individual_cremation,2026-12-10
+UK-003,England,East Midlands,Derbyshire,S45,independent,,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-004,England,East Midlands,Derbyshire,S80,independent,,False,False,,,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-005,England,East Midlands,Derbyshire,SK17,independent,,True,True,195,330,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-006,England,East Midlands,Leicestershire,CV13,independent,,True,False,,,True,True,False,appcc_member;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-007,England,East Midlands,Lincolnshire,PE20,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-008,England,East Midlands,Nottinghamshire,NG18,independent,,True,False,,,True,False,False,appcc_member;individual_cremation,2026-12-10
+UK-009,England,East Midlands,Nottinghamshire,NG2,unconfirmed,,True,True,95,310,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-010,England,East Midlands,Nottinghamshire,NG20,independent,,False,True,45,350,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-011,England,East Midlands,Nottinghamshire,NG9,independent,,False,True,75,320,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-012,England,East Midlands,West Northamptonshire,NN6,independent,,True,True,90,400,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation,2026-12-10
+UK-013,England,East Midlands,West Northamptonshire,NN6,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-014,England,East Midlands,West Northamptonshire,NN7,independent,,False,True,60,180,True,False,True,farewell_room;individual_cremation;same_day_option,2026-12-10
+UK-015,England,East of England,Cambridgeshire,SG8,corporate,IVC Evidensia / CPC / Petrest,False,True,175,370,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-016,England,East of England,Essex,CM3,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-017,England,East of England,Essex,CM3,independent,,True,False,,,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-018,England,East of England,Essex,CM5,independent,,True,False,,,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation,2026-12-10
+UK-019,England,East of England,Essex,CM7,independent,,False,True,115,345,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-020,England,East of England,Essex,CO11,unconfirmed,,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-021,England,East of England,Essex,EN9,independent,,False,True,175,175,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-022,England,East of England,Hertfordshire,SG4,independent,,False,True,100,420,False,False,False,same_day_option,2026-12-10
+UK-023,England,East of England,Hertfordshire,WD5,independent,,False,False,,,True,False,False,individual_cremation;pet_cemetery,2026-12-10
+UK-024,England,East of England,Norfolk,NR10,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-025,England,East of England,Norfolk,NR31,independent,,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-026,England,East of England,Norfolk,PE31,independent,,False,False,,,True,False,False,individual_cremation,2026-12-10
+UK-027,England,East of England,Suffolk,IP29,independent,,True,True,102,354,True,False,True,appcc_member;farewell_room;individual_cremation;same_day_option,2026-12-10
+UK-028,England,London,Camden,W1T,unconfirmed,,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-029,England,London,Ealing,UB5,independent,,False,True,110,325,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-030,England,London,Newham,E6,unconfirmed,,False,True,94,204,True,True,False,home_collection;individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-031,England,North East,County Durham,DH7,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-032,England,North East,County Durham,DL5,unconfirmed,,False,False,,,True,False,False,individual_cremation,2026-12-10
+UK-033,England,North East,North Tyneside,NE29,independent,,False,True,100,320,True,False,False,individual_cremation,2026-12-10
+UK-034,England,North East,South Tyneside,NE36,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-035,England,North East,Stockton-on-Tees,TS17,independent,,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-036,England,North East,Sunderland,NE37,unconfirmed,,False,True,105,355,True,False,False,individual_cremation,2026-12-10
+UK-037,England,North West,Bolton,BL3,independent,,False,False,,,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-038,England,North West,Bury,BL9,unconfirmed,,False,True,140,205,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-039,England,North West,Cumberland,CA28,independent,,False,True,80,450,True,True,False,home_collection;individual_cremation;same_day_option,2026-12-10
+UK-040,England,North West,Halton,WA7,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation;pet_cemetery,2026-12-10
+UK-041,England,North West,Lancashire,BB12,independent,,False,True,100,290,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-042,England,North West,Lancashire,BB4,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation;pet_cemetery,2026-12-10
+UK-043,England,North West,Lancashire,L39,independent,,False,True,85,350,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-044,England,North West,Lancashire,L40,independent,,False,True,85,185,True,False,False,individual_cremation,2026-12-10
+UK-045,England,North West,Lancashire,PR25,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-046,England,North West,Lancashire,PR3,independent,,False,True,115,275,False,False,False,,2026-12-10
+UK-047,England,North West,Stockport,SK7,independent,,False,True,125,195,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-048,England,North West,Warrington,WA5,independent,,False,False,,,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-049,England,North West,Westmorland and Furness,CA4,independent,,True,True,140,406,True,False,False,appcc_member;individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-050,England,North West,Wigan,M46,independent,,False,True,75,325,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-051,England,North West,Wigan,WN1,independent,,False,True,95,270,True,True,False,home_collection;individual_cremation;same_day_option,2026-12-10
+UK-052,England,North West,Wirral,CH48,unconfirmed,,False,False,,,False,False,False,,2026-12-10
+UK-053,Northern Ireland,Northern Ireland,Belfast,BT4,corporate,IVC Evidensia / CPC / Petrest,False,True,175,370,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-054,Northern Ireland,Northern Ireland,Fermanagh and Omagh,BT78,unconfirmed,,False,True,140,308.5,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-055,Northern Ireland,Northern Ireland,Lisburn and Castlereagh,BT67,independent,,False,False,,,True,False,True,farewell_room;individual_cremation;same_day_option,2026-12-10
+UK-056,Northern Ireland,Northern Ireland,Mid and East Antrim,BT42,independent,,False,False,,,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-057,Scotland,Scotland,Aberdeenshire,AB21,independent,,True,False,,,False,False,False,appcc_member;pet_cemetery,2026-12-10
+UK-058,Scotland,Scotland,Aberdeenshire,AB23,independent,,False,True,96,366,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-059,Scotland,Scotland,Aberdeenshire,AB45,unconfirmed,,False,True,40,250,True,False,False,individual_cremation,2026-12-10
+UK-060,Scotland,Scotland,Angus,DD11,independent,,True,False,,,True,True,False,appcc_member;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-061,Scotland,Scotland,Argyll and Bute,PA29,unconfirmed,,False,False,,,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-062,Scotland,Scotland,Falkirk,FK2,independent,,True,True,120,504,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-063,Scotland,Scotland,Glasgow City,G69,independent,,False,True,100,400,True,False,False,individual_cremation,2026-12-10
+UK-064,Scotland,Scotland,Highland,IV7,unconfirmed,,False,True,95,325,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-065,Scotland,Scotland,North Ayrshire,KA11,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-066,Scotland,Scotland,Renfrewshire,PA3,unconfirmed,,False,True,220,280,True,False,True,farewell_room;individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-067,Scotland,Scotland,Renfrewshire,PA4,independent,,False,True,90,215,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-068,Scotland,Scotland,Scottish Borders,TD6,independent,,False,True,130,390,True,True,False,home_collection;individual_cremation;same_day_option,2026-12-10
+UK-069,Scotland,Scotland,Scottish Borders,TD6,independent,,False,True,75,295,True,False,True,farewell_room;individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-070,Scotland,Scotland,South Lanarkshire,ML9,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-071,Scotland,Scotland,West Dunbartonshire,G82,independent,,False,False,,,True,False,False,individual_cremation,2026-12-10
+UK-072,Scotland,Scotland,West Lothian,EH47,independent,,False,True,100,320,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-073,England,South East,Hampshire,RG20,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-074,England,South East,Hampshire,RG27,independent,,True,True,105,319,True,True,False,appcc_member;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-075,England,South East,Isle of Wight,PO30,unconfirmed,,True,False,,,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;pet_cemetery,2026-12-10
+UK-076,England,South East,Isle of Wight,PO38,unconfirmed,,False,True,50,320,True,False,False,individual_cremation,2026-12-10
+UK-077,England,South East,Kent,CT12,independent,,False,True,89,329,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-078,England,South East,Kent,CT15,independent,,False,True,75,75,False,False,False,,2026-12-10
+UK-079,England,South East,Kent,TN26,independent,,False,True,126,360,True,True,False,home_collection;individual_cremation;same_day_option,2026-12-10
+UK-080,England,South East,Kent,TN30,independent,,False,True,95,275,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-081,England,South East,Oxfordshire,RG4,independent,,False,True,102,308,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-082,England,South East,Surrey,GU24,unconfirmed,,False,True,40,300,True,False,False,individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-083,England,South East,Surrey,KT11,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation;pet_cemetery,2026-12-10
+UK-084,England,South East,Surrey,KT11,unconfirmed,,False,False,,,True,False,False,individual_cremation,2026-12-10
+UK-085,England,South East,Surrey,RH9,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-086,England,South East,West Sussex,PO18,independent,,True,False,,,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation,2026-12-10
+UK-087,England,South East,West Sussex,RH19,independent,,True,True,152,308,True,False,False,appcc_member;individual_cremation;pet_cemetery,2026-12-10
+UK-088,England,South West,Bath and North East Somerset,BS31,corporate,IVC Evidensia / CPC / Petrest,False,True,175,370,True,False,False,individual_cremation,2026-12-10
+UK-089,England,South West,Cornwall,PL17,independent,,False,True,120,360,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-090,England,South West,Cornwall,TR19,independent,,False,True,84.16,543.18,True,False,False,individual_cremation;pet_cemetery,2026-12-10
+UK-091,England,South West,Cornwall,TR8,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-092,England,South West,Devon,EX14,independent,,False,True,98,374,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-093,England,South West,Devon,EX15,independent,,True,True,115,185,True,True,False,appcc_member;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-094,England,South West,Devon,EX31,independent,,True,False,,,True,False,True,appcc_member;farewell_room;individual_cremation,2026-12-10
+UK-095,England,South West,Devon,PL21,unconfirmed,,False,False,,,True,False,False,individual_cremation,2026-12-10
+UK-096,England,South West,Devon,TQ7,independent,,True,True,115,300,True,True,False,appcc_member;home_collection;individual_cremation;pet_cemetery,2026-12-10
+UK-097,England,South West,Dorset,BH22,independent,,False,True,90,360,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-098,England,South West,Dorset,SP8,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-099,England,South West,Gloucestershire,GL20,corporate,IVC Evidensia / CPC / Petrest,False,True,175,370,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-100,England,South West,Gloucestershire,GL54,unconfirmed,,True,True,150,390,True,False,False,appcc_member;individual_cremation,2026-12-10
+UK-101,England,South West,Gloucestershire,GL6,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-102,England,South West,North Somerset,BS29,unconfirmed,,False,True,195,370,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-103,England,South West,Somerset,BA9,independent,,True,False,,,False,False,False,appcc_member,2026-12-10
+UK-104,England,South West,Somerset,TA6,independent,,False,True,75,200,True,False,True,farewell_room;individual_cremation;same_day_option,2026-12-10
+UK-105,England,South West,South Gloucestershire,BS16,independent,,True,False,,,True,True,False,appcc_member;home_collection;individual_cremation,2026-12-10
+UK-106,England,South West,South Gloucestershire,BS30,independent,,False,True,80,280,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-107,England,South West,Torbay,TQ4,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-108,Wales,Wales,Bridgend,CF32,unconfirmed,,False,True,140,310,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-109,Wales,Wales,Bridgend,CF34,independent,,True,False,,,True,False,False,appcc_member;individual_cremation;same_day_option,2026-12-10
+UK-110,Wales,Wales,Cardiff,CF11,independent,,False,False,,,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-111,Wales,Wales,Carmarthenshire,SA14,unconfirmed,,False,False,,,False,True,True,farewell_room;home_collection;same_day_option,2026-12-10
+UK-112,Wales,Wales,Carmarthenshire,SA19,unconfirmed,,False,True,120,280,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-113,Wales,Wales,Carmarthenshire,SA32,independent,,True,False,,,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-114,Wales,Wales,Flintshire,CH8,independent,,True,True,195,324,True,True,False,appcc_member;home_collection;individual_cremation;pet_cemetery;same_day_option,2026-12-10
+UK-115,Wales,Wales,Newport,NP26,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-116,Wales,Wales,Powys,SA9,independent,,True,True,120,250,True,True,False,appcc_member;home_collection;individual_cremation,2026-12-10
+UK-117,Wales,Wales,Powys,SY18,independent,,True,False,,,False,False,False,appcc_member,2026-12-10
+UK-118,Wales,Wales,Powys,SY20,independent,,False,True,95,240,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-119,Wales,Wales,Torfaen,NP44,independent,,False,True,100,240,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-120,England,West Midlands,"Herefordshire, County of",HR8,independent,,True,True,125,350,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-121,England,West Midlands,Shropshire,SY13,independent,,True,True,115,395,True,True,True,appcc_member;farewell_room;home_collection;individual_cremation,2026-12-10
+UK-122,England,West Midlands,Solihull,B93,independent,,True,True,125,265,True,False,True,appcc_member;farewell_room;individual_cremation;same_day_option,2026-12-10
+UK-123,England,West Midlands,Staffordshire,DY7,independent,,True,True,105,330,True,False,False,appcc_member;individual_cremation;same_day_option,2026-12-10
+UK-124,England,West Midlands,Staffordshire,ST14,independent,,False,False,,,True,False,False,individual_cremation;pet_cemetery,2026-12-10
+UK-125,England,West Midlands,Staffordshire,ST21,independent,,True,False,,,True,False,True,appcc_member;farewell_room;individual_cremation;same_day_option,2026-12-10
+UK-126,England,West Midlands,Telford and Wrekin,TF10,independent,,False,True,95,425,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-127,England,West Midlands,Walsall,WS3,independent,,True,True,132,318,False,False,False,appcc_member,2026-12-10
+UK-128,England,West Midlands,Warwickshire,CV47,independent,,False,False,,,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-129,England,West Midlands,Warwickshire,CV7,independent,,True,False,,,True,False,False,appcc_member;individual_cremation;pet_cemetery,2026-12-10
+UK-130,England,West Midlands,Worcestershire,B47,independent,,False,False,,,True,False,False,individual_cremation,2026-12-10
+UK-131,England,West Midlands,Worcestershire,WR7,independent,,False,False,,,True,False,False,individual_cremation;same_day_option,2026-12-10
+UK-132,England,Yorkshire and The Humber,Bradford,BD13,independent,,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-133,England,Yorkshire and The Humber,Calderdale,HX6,independent,,False,False,,,False,False,False,,2026-12-10
+UK-134,England,Yorkshire and The Humber,Doncaster,DN6,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-135,England,Yorkshire and The Humber,East Riding of Yorkshire,HU12,unconfirmed,,False,True,85,305,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-136,England,Yorkshire and The Humber,Leeds,LS12,independent,,False,True,120,300,False,False,False,,2026-12-10
+UK-137,England,Yorkshire and The Humber,Leeds,LS13,unconfirmed,,False,False,,,False,False,True,farewell_room,2026-12-10
+UK-138,England,Yorkshire and The Humber,North Lincolnshire,DN17,corporate,Funecap / Anima Care (ex-CVS),False,True,175.8,465.8,True,True,True,farewell_room;home_collection;individual_cremation;pet_cemetery,2026-12-10
+UK-139,England,Yorkshire and The Humber,North Lincolnshire,DN9,independent,,True,True,90,335,True,False,True,appcc_member;farewell_room;individual_cremation,2026-12-10
+UK-140,England,Yorkshire and The Humber,North Yorkshire,LS21,independent,,False,True,140,275,True,False,True,farewell_room;individual_cremation,2026-12-10
+UK-141,England,Yorkshire and The Humber,North Yorkshire,LS24,corporate,VetPartners / PCS,False,False,,,True,True,True,farewell_room;home_collection;individual_cremation;same_day_option,2026-12-10
+UK-142,England,Yorkshire and The Humber,North Yorkshire,YO18,independent,,False,True,95,185,True,True,True,farewell_room;home_collection;individual_cremation,2026-12-10
+UK-143,England,Yorkshire and The Humber,North Yorkshire,YO8,unconfirmed,,False,False,,,True,True,False,home_collection;individual_cremation,2026-12-10
+UK-144,England,Yorkshire and The Humber,Rotherham,S60,independent,,False,True,91,319,False,True,True,farewell_room;home_collection,2026-12-10
+UK-145,England,Yorkshire and The Humber,Sheffield,S6,corporate,IVC Evidensia / CPC / Petrest,False,True,370,430,True,False,False,individual_cremation,2026-12-10
+UK-146,England,Yorkshire and The Humber,Wakefield,WF4,unconfirmed,,False,False,,,True,True,False,home_collection;individual_cremation;same_day_option,2026-12-10

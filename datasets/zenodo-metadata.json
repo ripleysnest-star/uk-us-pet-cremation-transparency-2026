@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "title": "2026 UK & US Pet Cremation Price Transparency Dataset (522 Providers Audited)",
+    "upload_type": "dataset",
+    "resourceTypeGeneral": "Dataset",
+    "publication_date": "2026-12-10",
+    "version": "1.0.0",
+    "language": "eng",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "creators": [
+      {
+        "name": "White Doe",
+        "affiliation": "Lake District, UK"
+      }
+    ],
+    "description": "Anonymized open-data dataset from the White Doe 2026 UK & US Pet Cremation Transparency Study, auditing 522 active pet cremation providers live on 10 December 2026 (146 UK providers across 4 nations and 12 regions; 376 US providers across all 50 states and Washington, D.C.). Records online price publication rates, published minimum and maximum individual/private cremation prices in GBP and USD, independent versus corporate ownership cohorts, corporate chain scorecards, APPCC and IAOPCC accreditation indicators, and US Aquamation (alkaline hydrolysis) availability. Released under CC BY 4.0 for consumer policy, veterinary economics, and journalism research.",
+    "keywords": [
+      "pet cremation",
+      "price transparency",
+      "veterinary economics",
+      "consumer protection",
+      "UK Competition and Markets Authority",
+      "aquamation",
+      "alkaline hydrolysis",
+      "pet aftercare",
+      "United Kingdom",
+      "United States"
+    ],
+    "notes": "Contact: hello@whitedoeurns.com. Published by White Doe, Lake District, UK. Full interactive study and methodology: https://whitedoeurns.com/pages/pet-cremation-transparency-report-2026",
+    "related_identifiers": [
+      {
+        "identifier": "https://whitedoeurns.com/pages/pet-cremation-transparency-report-2026",
+        "relation": "isDocumentedBy",
+        "resource_type": "publication-report",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://whitedoeurns.com/en-gb/pages/uk-pet-cremation-directory",
+        "relation": "isSupplementTo",
+        "resource_type": "other",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://whitedoeurns.com/pages/us-pet-cremation-directory",
+        "relation": "isSupplementTo",
+        "resource_type": "other",
+        "scheme": "url"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "White Doe Research Desk",
+        "type": "DataCurator",
+        "affiliation": "Lake District, UK"
+      }
+    ],
+    "locations": [
+      {
+        "place": "United Kingdom (4 nations, 12 regions)"
+      },
+      {
+        "place": "United States (50 states and Washington, D.C.)"
+      }
+    ]
+  },
+  "datacite_schema_alignment": {
+    "schemaVersion": "http://datacite.org/schema/kernel-4",
+    "types": {
+      "resourceTypeGeneral": "Dataset",
+      "resourceType": "Tabular Consumer Price Audit"
+    },
+    "publisher": "White Doe",
+    "publicationYear": "2026",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/",
+        "rightsIdentifier": "CC-BY-4.0"
+      }
+    ]
+  }
+}

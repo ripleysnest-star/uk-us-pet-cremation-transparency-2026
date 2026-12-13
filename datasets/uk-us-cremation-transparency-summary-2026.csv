@@ -1,0 +1,35 @@
+section,market,segment,verified_sites,price_published_sites,price_published_pct,price_hidden_sites,price_hidden_pct,currency,median_min_price,median_max_price,extra_metric_name,extra_metric_value
+headline,UK+US,All Audited Providers,522,221,42.3,301,57.7,MIXED,,,http_200_and_geocoded_pct,100.0
+headline,UK,All UK Providers (4 Nations / 12 Regions),146,85,58.2,61,41.8,GBP,105,324,appcc_accredited_sites,36
+headline,US,All US Providers (50 States + DC),376,136,36.2,240,63.8,USD,170.0,349.5,aquamation_sites,75
+ownership_cohort,UK,UK Confirmed Independent,92,58,63.0,34,37.0,GBP,100.0,320.0,,
+ownership_cohort,UK,UK Corporate Group,27,12,44.4,15,55.6,GBP,175.8,465.8,,
+ownership_cohort,UK,UK Unconfirmed Local,27,15,55.6,12,44.4,GBP,105,308.5,,
+ownership_cohort,US,US Confirmed Independent,131,56,42.7,75,57.3,USD,175.0,355.0,,
+ownership_cohort,US,US Corporate Chain/Franchise,109,19,17.4,90,82.6,USD,170.0,335.0,,
+ownership_cohort,US,US Unconfirmed Local,136,61,44.9,75,55.1,USD,150.0,325.0,,
+ownership_cohort,US,US Non-Corporate Combined (Independent + Local),267,117,43.8,150,56.2,USD,169.0,350.0,,
+corporate_group,UK,VetPartners / PCS,15,0,0.0,15,100.0,GBP,,,,
+corporate_group,UK,Funecap / Anima Care (ex-CVS),7,7,100.0,0,0.0,GBP,175.8,465.8,,
+corporate_group,UK,IVC Evidensia / CPC / Petrest,5,5,100.0,0,0.0,GBP,175,370,,
+corporate_group,US,Gateway Services,63,0,0.0,63,100.0,USD,,,,
+corporate_group,US,Pet Passages (Franchise),19,19,100.0,0,0.0,USD,170.0,335.0,,
+corporate_group,US,Pet Meadow / Anima Care,11,0,0.0,11,100.0,USD,,,,
+corporate_group,US,Faithful Companion,11,0,0.0,11,100.0,USD,,,,
+corporate_group,US,Resting Rainbow,5,0,0.0,5,100.0,USD,,,,
+uk_region,UK,South West,20,13,65.0,7,35.0,GBP,115,370,independent_sites,11
+uk_region,UK,North West,16,12,75.0,4,25.0,GBP,107.5,307.5,independent_sites,11
+uk_region,UK,Scotland,16,11,68.8,5,31.2,GBP,100,325,independent_sites,10
+uk_region,UK,South East,15,10,66.7,5,33.3,GBP,98.5,313.5,independent_sites,8
+uk_region,UK,Yorkshire and The Humber,15,8,53.3,7,46.7,GBP,107.5,312.0,independent_sites,7
+uk_region,UK,East Midlands,14,7,50.0,7,50.0,GBP,75,320,independent_sites,11
+uk_region,UK,East of England,13,5,38.5,8,61.5,GBP,115,354,independent_sites,9
+uk_region,UK,Wales,12,6,50.0,6,50.0,GBP,120.0,265.0,independent_sites,8
+uk_region,UK,West Midlands,12,6,50.0,6,50.0,GBP,120.0,340.0,independent_sites,12
+uk_region,UK,North East,6,3,50.0,3,50.0,GBP,105,355,independent_sites,2
+uk_region,UK,Northern Ireland,4,2,50.0,2,50.0,GBP,157.5,339.25,independent_sites,2
+uk_region,UK,London,3,2,66.7,1,33.3,GBP,102.0,264.5,independent_sites,1
+us_region,US,West & Southwest,94,41,43.6,53,56.4,USD,140.0,360.0,aquamation_sites,25
+us_region,US,Northeast & Mid-Atlantic,94,31,33.0,63,67.0,USD,210.0,370.0,aquamation_sites,19
+us_region,US,Southeast,95,28,29.5,67,70.5,USD,157.5,347.5,aquamation_sites,19
+us_region,US,Midwest,93,36,38.7,57,61.3,USD,175.0,297.5,aquamation_sites,12

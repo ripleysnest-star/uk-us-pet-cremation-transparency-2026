@@ -1,0 +1,377 @@
+provider_id,us_region,state,state_abbr,zip_prefix_3,ownership,corporate_group,iaopcc_member,aquamation,price_published,price_min_usd,price_max_usd,private_cremation,home_pickup,witnessed_cremation,pet_cemetery,services,verified_date
+US-001,West & Southwest,Alaska,AK,995,independent,,False,True,True,165.0,365.0,True,False,True,False,aquamation;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-002,West & Southwest,Alaska,AK,996,unconfirmed,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-003,West & Southwest,Alaska,AK,997,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-004,Southeast,Alabama,AL,350,unconfirmed,,True,False,False,,,True,True,True,True,home_pickup;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-005,Southeast,Alabama,AL,351,independent,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-006,Southeast,Alabama,AL,354,unconfirmed,,False,False,False,,,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-007,Southeast,Alabama,AL,356,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-008,Southeast,Alabama,AL,358,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-009,Southeast,Alabama,AL,363,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-010,Southeast,Alabama,AL,366,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-011,Southeast,Alabama,AL,366,unconfirmed,,False,True,True,150.0,375.0,False,True,False,False,aquamation;home_pickup;individual_cremation,2026-12-10
+US-012,Southeast,Arkansas,AR,718,corporate,Pet Passages (Franchise),False,False,True,180.0,310.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-013,Southeast,Arkansas,AR,721,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-014,Southeast,Arkansas,AR,722,independent,,False,False,False,,,False,True,False,False,home_pickup,2026-12-10
+US-015,Southeast,Arkansas,AR,728,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-016,West & Southwest,Arizona,AZ,850,independent,,False,False,False,,,True,True,False,False,home_pickup;individual_cremation;private_cremation;same_day;viewing_room,2026-12-10
+US-017,West & Southwest,Arizona,AZ,850,corporate,Gateway Services,True,True,False,,,True,False,True,False,aquamation;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-018,West & Southwest,Arizona,AZ,852,independent,,False,True,True,75.0,349.0,False,True,False,False,aquamation;home_pickup;individual_cremation,2026-12-10
+US-019,West & Southwest,Arizona,AZ,852,unconfirmed,,False,True,False,,,True,True,False,False,aquamation;home_pickup;private_cremation,2026-12-10
+US-020,West & Southwest,Arizona,AZ,852,independent,,False,False,True,175.0,250.0,True,False,False,False,private_cremation,2026-12-10
+US-021,West & Southwest,Arizona,AZ,857,independent,,False,False,False,,,False,True,True,False,home_pickup;individual_cremation;same_day;viewing_room;witnessed_cremation,2026-12-10
+US-022,West & Southwest,Arizona,AZ,863,independent,,False,False,False,,,True,False,True,False,individual_cremation;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-023,West & Southwest,California,CA,900,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-024,West & Southwest,California,CA,902,unconfirmed,,False,True,False,,,True,False,False,True,aquamation;individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-025,West & Southwest,California,CA,912,independent,,False,True,True,399.0,449.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation,2026-12-10
+US-026,West & Southwest,California,CA,913,independent,,True,False,False,,,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-027,West & Southwest,California,CA,913,corporate,Gateway Services,True,True,False,,,True,False,True,False,aquamation;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-028,West & Southwest,California,CA,919,independent,,False,True,True,250.0,450.0,False,True,False,False,aquamation;home_pickup;individual_cremation;viewing_room,2026-12-10
+US-029,West & Southwest,California,CA,921,unconfirmed,,False,True,False,,,False,False,False,False,aquamation,2026-12-10
+US-030,West & Southwest,California,CA,921,unconfirmed,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation;same_day,2026-12-10
+US-031,West & Southwest,California,CA,926,unconfirmed,,True,True,False,,,True,False,False,False,aquamation;private_cremation;viewing_room,2026-12-10
+US-032,West & Southwest,California,CA,928,independent,,False,True,True,275.0,515.0,True,False,False,False,aquamation;private_cremation,2026-12-10
+US-033,West & Southwest,California,CA,945,corporate,Gateway Services,True,False,False,,,True,False,True,True,individual_cremation;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-034,West & Southwest,California,CA,948,independent,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-035,West & Southwest,California,CA,951,unconfirmed,,False,False,True,275.0,475.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-036,West & Southwest,California,CA,953,independent,,False,False,False,,,True,False,True,False,private_cremation;witnessed_cremation,2026-12-10
+US-037,West & Southwest,California,CA,958,independent,,False,False,True,155.0,395.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;same_day;viewing_room;witnessed_cremation,2026-12-10
+US-038,West & Southwest,Colorado,CO,800,independent,,False,False,True,85.0,345.0,True,True,True,True,home_pickup;individual_cremation;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-039,West & Southwest,Colorado,CO,801,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-040,West & Southwest,Colorado,CO,801,corporate,Pet Passages (Franchise),False,False,True,125.0,300.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;same_day;viewing_room,2026-12-10
+US-041,West & Southwest,Colorado,CO,802,unconfirmed,,False,True,False,,,True,True,False,False,aquamation;home_pickup;private_cremation;viewing_room,2026-12-10
+US-042,West & Southwest,Colorado,CO,803,independent,,True,True,True,115.0,625.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation,2026-12-10
+US-043,West & Southwest,Colorado,CO,803,independent,,False,True,False,,,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation,2026-12-10
+US-044,West & Southwest,Colorado,CO,805,unconfirmed,,False,False,True,50.0,200.0,True,False,False,True,individual_cremation;pet_cemetery;private_cremation;same_day,2026-12-10
+US-045,West & Southwest,Colorado,CO,809,independent,,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-046,Northeast & Mid-Atlantic,Connecticut,CT,060,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-047,Northeast & Mid-Atlantic,Connecticut,CT,064,unconfirmed,,False,False,True,260.0,370.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-048,Northeast & Mid-Atlantic,Connecticut,CT,064,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-049,Northeast & Mid-Atlantic,Connecticut,CT,064,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,True,True,aquamation;home_pickup;pet_cemetery;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-050,Northeast & Mid-Atlantic,Connecticut,CT,064,corporate,Pet Passages (Franchise),False,False,True,210.0,320.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-051,Northeast & Mid-Atlantic,Connecticut,CT,069,independent,,False,False,True,260.0,425.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-052,Northeast & Mid-Atlantic,District of Columbia,DC,200,unconfirmed,,False,False,False,,,False,False,False,False,,2026-12-10
+US-053,Northeast & Mid-Atlantic,District of Columbia,DC,200,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-054,Northeast & Mid-Atlantic,Delaware,DE,198,unconfirmed,,False,True,True,150.0,450.0,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-055,Northeast & Mid-Atlantic,Delaware,DE,198,independent,,False,False,False,,,False,False,False,False,,2026-12-10
+US-056,Northeast & Mid-Atlantic,Delaware,DE,199,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-057,Northeast & Mid-Atlantic,Delaware,DE,199,independent,,True,False,True,280.0,415.0,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-058,Southeast,Florida,FL,320,independent,,False,False,True,125.0,425.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;same_day,2026-12-10
+US-059,Southeast,Florida,FL,322,unconfirmed,,False,False,False,,,True,False,True,True,individual_cremation;pet_cemetery;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-060,Southeast,Florida,FL,322,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-061,Southeast,Florida,FL,328,independent,,False,False,True,95.0,160.0,False,False,False,False,,2026-12-10
+US-062,Southeast,Florida,FL,329,corporate,Pet Passages (Franchise),False,False,True,180.0,370.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-063,Southeast,Florida,FL,331,independent,,False,True,False,,,True,True,False,False,aquamation;home_pickup;private_cremation,2026-12-10
+US-064,Southeast,Florida,FL,333,unconfirmed,,False,False,False,,,False,False,False,False,,2026-12-10
+US-065,Southeast,Florida,FL,333,corporate,Pet Meadow / Anima Care,True,True,False,,,True,False,False,True,aquamation;pet_cemetery;private_cremation,2026-12-10
+US-066,Southeast,Florida,FL,334,independent,,False,True,True,275.0,475.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation,2026-12-10
+US-067,Southeast,Florida,FL,336,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-068,Southeast,Florida,FL,336,corporate,Resting Rainbow,True,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-069,Southeast,Florida,FL,337,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-070,Southeast,Florida,FL,337,corporate,Pet Passages (Franchise),False,False,True,155.0,355.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-071,Southeast,Florida,FL,338,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-072,Southeast,Florida,FL,341,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-073,Southeast,Florida,FL,342,independent,,False,False,False,,,True,True,False,False,home_pickup;private_cremation;same_day,2026-12-10
+US-074,Southeast,Florida,FL,344,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-075,Southeast,Florida,FL,346,unconfirmed,,False,True,False,,,True,False,False,False,aquamation;private_cremation;viewing_room,2026-12-10
+US-076,Southeast,Georgia,GA,300,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-077,Southeast,Georgia,GA,300,unconfirmed,,False,True,True,189.0,409.0,True,True,False,True,aquamation;home_pickup;individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-078,Southeast,Georgia,GA,300,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-079,Southeast,Georgia,GA,300,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-080,Southeast,Georgia,GA,301,independent,,False,False,True,255.0,485.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-081,Southeast,Georgia,GA,301,corporate,Gateway Services,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-082,Southeast,Georgia,GA,303,corporate,Resting Rainbow,True,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-083,Southeast,Georgia,GA,306,independent,,False,False,True,185.0,295.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-084,Southeast,Georgia,GA,309,unconfirmed,,False,False,True,75.0,275.0,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-085,Southeast,Georgia,GA,312,unconfirmed,,False,True,True,75.0,350.0,False,True,False,False,aquamation;home_pickup;individual_cremation,2026-12-10
+US-086,Southeast,Georgia,GA,319,independent,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-087,West & Southwest,Hawaii,HI,967,unconfirmed,,False,False,True,135.0,300.0,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-088,West & Southwest,Hawaii,HI,967,independent,,False,False,True,175.0,600.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-089,West & Southwest,Hawaii,HI,967,independent,,False,False,False,,,True,True,False,True,home_pickup;individual_cremation;pet_cemetery;private_cremation;same_day;viewing_room,2026-12-10
+US-090,West & Southwest,Hawaii,HI,967,independent,,False,False,False,,,False,True,False,False,home_pickup,2026-12-10
+US-091,West & Southwest,Hawaii,HI,968,unconfirmed,,False,False,False,,,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-092,Midwest,Iowa,IA,501,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-093,Midwest,Iowa,IA,505,independent,,False,False,True,100.0,245.0,False,False,False,False,individual_cremation,2026-12-10
+US-094,Midwest,Iowa,IA,524,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery;viewing_room,2026-12-10
+US-095,Midwest,Iowa,IA,524,unconfirmed,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-096,West & Southwest,Idaho,ID,834,unconfirmed,,False,False,True,130.0,180.0,True,True,False,False,home_pickup;private_cremation;same_day,2026-12-10
+US-097,West & Southwest,Idaho,ID,836,independent,,True,False,False,,,False,False,False,False,,2026-12-10
+US-098,West & Southwest,Idaho,ID,837,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-099,West & Southwest,Idaho,ID,838,unconfirmed,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-100,Midwest,Illinois,IL,600,unconfirmed,,False,True,False,,,True,False,False,False,aquamation;private_cremation,2026-12-10
+US-101,Midwest,Illinois,IL,600,unconfirmed,,False,True,False,,,True,False,False,False,aquamation;private_cremation,2026-12-10
+US-102,Midwest,Illinois,IL,601,corporate,Resting Rainbow,True,False,False,,,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-103,Midwest,Illinois,IL,601,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-104,Midwest,Illinois,IL,605,unconfirmed,,False,False,True,195.0,295.0,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-105,Midwest,Illinois,IL,605,corporate,Gateway Services,True,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-106,Midwest,Illinois,IL,606,independent,,False,False,True,130.0,160.0,True,False,False,False,private_cremation,2026-12-10
+US-107,Midwest,Illinois,IL,611,unconfirmed,,False,False,False,,,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-108,Midwest,Illinois,IL,611,unconfirmed,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-109,Midwest,Illinois,IL,617,independent,,False,False,True,170.0,170.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-110,Midwest,Illinois,IL,618,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-111,Midwest,Indiana,IN,462,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-112,Midwest,Indiana,IN,462,independent,,False,False,True,150.0,325.0,False,False,False,False,individual_cremation,2026-12-10
+US-113,Midwest,Indiana,IN,463,corporate,Faithful Companion,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-114,Midwest,Indiana,IN,465,unconfirmed,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-115,Midwest,Indiana,IN,467,corporate,Gateway Services,True,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-116,Midwest,Indiana,IN,468,unconfirmed,,False,False,True,285.0,485.0,False,False,False,False,individual_cremation,2026-12-10
+US-117,Midwest,Indiana,IN,471,independent,,False,False,True,150.0,170.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-118,Midwest,Kansas,KS,662,independent,,False,True,False,,,True,False,False,False,aquamation;individual_cremation;private_cremation,2026-12-10
+US-119,Midwest,Kansas,KS,666,independent,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-120,Midwest,Kansas,KS,672,independent,,False,False,True,180.0,310.0,False,False,False,False,individual_cremation,2026-12-10
+US-121,Midwest,Kansas,KS,672,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-122,Southeast,Kentucky,KY,400,corporate,Pet Passages (Franchise),False,False,True,140.0,250.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-123,Southeast,Kentucky,KY,401,unconfirmed,,False,True,False,,,True,False,False,True,aquamation;pet_cemetery;private_cremation,2026-12-10
+US-124,Southeast,Kentucky,KY,402,unconfirmed,,False,False,False,,,True,False,False,False,individual_cremation;private_cremation;viewing_room,2026-12-10
+US-125,Southeast,Kentucky,KY,402,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-126,Southeast,Kentucky,KY,405,independent,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-127,Southeast,Kentucky,KY,405,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-128,Southeast,Kentucky,KY,407,independent,,False,False,True,169.0,279.0,True,False,False,False,private_cremation;same_day,2026-12-10
+US-129,Southeast,Kentucky,KY,411,independent,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-130,Southeast,Kentucky,KY,421,independent,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-131,Southeast,Louisiana,LA,700,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-132,Southeast,Louisiana,LA,701,independent,,True,False,True,200.0,350.0,True,True,False,True,home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-133,Southeast,Louisiana,LA,705,independent,,False,False,True,100.0,380.0,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-134,Southeast,Louisiana,LA,705,corporate,Pet Passages (Franchise),False,False,True,130.0,320.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-135,Southeast,Louisiana,LA,707,independent,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-136,Southeast,Louisiana,LA,710,unconfirmed,,False,False,True,175.0,360.0,True,True,False,True,home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-137,Northeast & Mid-Atlantic,Massachusetts,MA,010,independent,,True,True,True,235.0,435.0,True,False,False,False,aquamation;private_cremation,2026-12-10
+US-138,Northeast & Mid-Atlantic,Massachusetts,MA,015,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-139,Northeast & Mid-Atlantic,Massachusetts,MA,016,unconfirmed,,True,True,False,,,False,False,False,False,aquamation;individual_cremation,2026-12-10
+US-140,Northeast & Mid-Atlantic,Massachusetts,MA,018,unconfirmed,,False,True,True,195.0,450.0,False,True,False,False,aquamation;home_pickup;individual_cremation,2026-12-10
+US-141,Northeast & Mid-Atlantic,Massachusetts,MA,019,independent,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-142,Northeast & Mid-Atlantic,Massachusetts,MA,020,corporate,Gateway Services,True,False,False,,,True,False,True,True,individual_cremation;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-143,Northeast & Mid-Atlantic,Massachusetts,MA,023,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-144,Northeast & Mid-Atlantic,Maryland,MD,207,independent,,False,False,True,160.0,335.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-145,Northeast & Mid-Atlantic,Maryland,MD,208,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-146,Northeast & Mid-Atlantic,Maryland,MD,210,independent,,False,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-147,Northeast & Mid-Atlantic,Maryland,MD,212,independent,,False,False,True,225.0,475.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-148,Northeast & Mid-Atlantic,Maryland,MD,212,independent,,False,False,True,205.0,320.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-149,Northeast & Mid-Atlantic,Maryland,MD,212,unconfirmed,,False,False,True,200.0,300.0,True,False,False,False,private_cremation,2026-12-10
+US-150,Northeast & Mid-Atlantic,Maryland,MD,216,unconfirmed,,False,False,True,295.0,545.0,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-151,Northeast & Mid-Atlantic,Maryland,MD,217,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-152,Northeast & Mid-Atlantic,Maine,ME,040,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-153,Northeast & Mid-Atlantic,Maine,ME,040,independent,,False,True,False,,,True,False,False,False,aquamation;individual_cremation;private_cremation,2026-12-10
+US-154,Northeast & Mid-Atlantic,Maine,ME,042,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-155,Northeast & Mid-Atlantic,Maine,ME,043,independent,,False,False,False,,,True,False,True,False,private_cremation;same_day;witnessed_cremation,2026-12-10
+US-156,Northeast & Mid-Atlantic,Maine,ME,044,unconfirmed,,False,False,True,65.0,385.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-157,Midwest,Michigan,MI,480,unconfirmed,,False,True,False,,,False,False,False,True,aquamation;individual_cremation;pet_cemetery;viewing_room,2026-12-10
+US-158,Midwest,Michigan,MI,480,corporate,Faithful Companion,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-159,Midwest,Michigan,MI,481,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-160,Midwest,Michigan,MI,481,corporate,Pet Passages (Franchise),False,False,True,185.0,330.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-161,Midwest,Michigan,MI,483,corporate,Pet Passages (Franchise),False,False,True,175.0,320.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-162,Midwest,Michigan,MI,483,corporate,Resting Rainbow,True,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-163,Midwest,Michigan,MI,487,unconfirmed,,False,False,True,120.0,200.0,True,False,False,False,private_cremation,2026-12-10
+US-164,Midwest,Michigan,MI,489,unconfirmed,,False,True,True,150.0,250.0,False,True,False,False,aquamation;home_pickup;individual_cremation;viewing_room,2026-12-10
+US-165,Midwest,Michigan,MI,490,unconfirmed,,False,False,True,325.0,325.0,True,False,False,False,private_cremation,2026-12-10
+US-166,Midwest,Michigan,MI,493,corporate,Gateway Services,True,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-167,Midwest,Michigan,MI,496,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-168,Midwest,Minnesota,MN,551,independent,,False,False,True,200.0,225.0,True,False,False,False,private_cremation;same_day,2026-12-10
+US-169,Midwest,Minnesota,MN,551,independent,,False,True,True,195.0,295.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation;same_day,2026-12-10
+US-170,Midwest,Minnesota,MN,553,independent,,False,True,False,,,False,False,False,False,aquamation,2026-12-10
+US-171,Midwest,Minnesota,MN,553,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-172,Midwest,Minnesota,MN,554,unconfirmed,,False,False,True,195.0,650.0,True,False,False,False,individual_cremation;private_cremation;same_day;viewing_room,2026-12-10
+US-173,Midwest,Minnesota,MN,559,unconfirmed,,False,False,False,,,False,False,True,False,individual_cremation;same_day;witnessed_cremation,2026-12-10
+US-174,Midwest,Minnesota,MN,560,independent,,True,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-175,Midwest,Minnesota,MN,563,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation;same_day;viewing_room,2026-12-10
+US-176,Midwest,Minnesota,MN,567,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-177,Midwest,Missouri,MO,630,independent,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-178,Midwest,Missouri,MO,630,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-179,Midwest,Missouri,MO,631,independent,,False,False,True,245.0,345.0,False,False,False,False,viewing_room,2026-12-10
+US-180,Midwest,Missouri,MO,641,unconfirmed,,True,True,True,200.0,800.0,True,True,False,False,aquamation;home_pickup;private_cremation,2026-12-10
+US-181,Midwest,Missouri,MO,641,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-182,Midwest,Missouri,MO,641,independent,,True,False,True,165.0,220.0,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-183,Midwest,Missouri,MO,645,unconfirmed,,False,False,True,185.0,360.0,True,True,False,False,home_pickup;private_cremation;viewing_room,2026-12-10
+US-184,Midwest,Missouri,MO,658,unconfirmed,,True,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-185,Southeast,Mississippi,MS,392,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-186,Southeast,Mississippi,MS,395,independent,,True,False,False,,,True,True,True,False,home_pickup;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-187,Southeast,Mississippi,MS,395,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-188,West & Southwest,Montana,MT,591,corporate,Pet Passages (Franchise),False,False,True,110.0,300.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-189,West & Southwest,Montana,MT,596,independent,,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-190,West & Southwest,Montana,MT,597,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-191,Southeast,North Carolina,NC,270,independent,,False,False,False,,,False,True,False,False,home_pickup,2026-12-10
+US-192,Southeast,North Carolina,NC,274,unconfirmed,,False,False,False,,,False,False,False,False,,2026-12-10
+US-193,Southeast,North Carolina,NC,275,independent,,False,True,True,195.0,400.0,False,False,False,False,aquamation;individual_cremation,2026-12-10
+US-194,Southeast,North Carolina,NC,275,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-195,Southeast,North Carolina,NC,275,independent,,False,True,False,,,True,True,False,True,aquamation;home_pickup;individual_cremation;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-196,Southeast,North Carolina,NC,275,unconfirmed,,False,True,False,,,False,False,False,False,aquamation,2026-12-10
+US-197,Southeast,North Carolina,NC,278,independent,,False,False,False,,,False,False,False,False,,2026-12-10
+US-198,Southeast,North Carolina,NC,280,corporate,Pet Passages (Franchise),False,False,True,125.0,345.0,True,True,True,False,home_pickup;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-199,Southeast,North Carolina,NC,282,corporate,Gateway Services,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-200,Southeast,North Carolina,NC,282,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-201,Southeast,North Carolina,NC,282,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-202,Midwest,North Dakota,ND,580,unconfirmed,,False,True,True,200.0,300.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-203,Midwest,North Dakota,ND,581,unconfirmed,,False,True,False,,,False,False,False,False,aquamation;individual_cremation;viewing_room,2026-12-10
+US-204,Midwest,North Dakota,ND,586,independent,,False,False,True,245.0,395.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-205,Midwest,Nebraska,NE,681,corporate,Gateway Services,True,True,False,,,True,False,False,True,aquamation;individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-206,Midwest,Nebraska,NE,681,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-207,Midwest,Nebraska,NE,684,unconfirmed,,False,False,True,175.0,275.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-208,Midwest,Nebraska,NE,685,independent,,False,False,True,85.0,155.0,True,False,False,False,private_cremation,2026-12-10
+US-209,Midwest,Nebraska,NE,685,unconfirmed,,False,False,False,,,True,False,True,True,pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-210,Northeast & Mid-Atlantic,New Hampshire,NH,030,unconfirmed,,False,False,False,,,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-211,Northeast & Mid-Atlantic,New Hampshire,NH,038,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-212,Northeast & Mid-Atlantic,New Hampshire,NH,038,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-213,Northeast & Mid-Atlantic,New Hampshire,NH,038,corporate,Pet Passages (Franchise),False,False,True,265.0,355.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-214,Northeast & Mid-Atlantic,New Jersey,NJ,070,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-215,Northeast & Mid-Atlantic,New Jersey,NJ,070,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-216,Northeast & Mid-Atlantic,New Jersey,NJ,074,unconfirmed,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-217,Northeast & Mid-Atlantic,New Jersey,NJ,078,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-218,Northeast & Mid-Atlantic,New Jersey,NJ,081,independent,,False,False,False,,,True,True,True,False,home_pickup;individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-219,Northeast & Mid-Atlantic,New Jersey,NJ,082,unconfirmed,,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-220,Northeast & Mid-Atlantic,New Jersey,NJ,083,independent,,False,False,True,230.0,380.0,True,False,False,False,private_cremation,2026-12-10
+US-221,Northeast & Mid-Atlantic,New Jersey,NJ,085,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-222,Northeast & Mid-Atlantic,New Jersey,NJ,086,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-223,West & Southwest,New Mexico,NM,870,unconfirmed,,False,False,True,125.0,275.0,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-224,West & Southwest,New Mexico,NM,871,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-225,West & Southwest,New Mexico,NM,875,unconfirmed,,False,True,False,,,False,True,False,False,aquamation;home_pickup,2026-12-10
+US-226,West & Southwest,New Mexico,NM,875,unconfirmed,,False,True,True,85.0,305.0,False,False,False,False,aquamation;individual_cremation,2026-12-10
+US-227,West & Southwest,Nevada,NV,890,unconfirmed,,False,False,True,65.0,590.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-228,West & Southwest,Nevada,NV,891,independent,,False,False,False,,,False,False,False,False,,2026-12-10
+US-229,West & Southwest,Nevada,NV,891,corporate,Gateway Services,True,False,False,,,True,False,True,True,individual_cremation;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-230,West & Southwest,Nevada,NV,895,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-231,West & Southwest,Nevada,NV,895,independent,,False,True,True,160.0,350.0,False,False,False,False,aquamation;individual_cremation,2026-12-10
+US-232,Northeast & Mid-Atlantic,New York,NY,105,independent,,True,False,True,650.0,650.0,False,False,False,True,individual_cremation;pet_cemetery;viewing_room,2026-12-10
+US-233,Northeast & Mid-Atlantic,New York,NY,114,independent,,False,False,False,,,False,False,False,False,individual_cremation;viewing_room,2026-12-10
+US-234,Northeast & Mid-Atlantic,New York,NY,115,unconfirmed,,False,True,False,,,False,True,False,True,aquamation;home_pickup;individual_cremation;pet_cemetery,2026-12-10
+US-235,Northeast & Mid-Atlantic,New York,NY,117,independent,,True,False,False,,,True,True,True,True,home_pickup;individual_cremation;pet_cemetery;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-236,Northeast & Mid-Atlantic,New York,NY,119,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-237,Northeast & Mid-Atlantic,New York,NY,120,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-238,Northeast & Mid-Atlantic,New York,NY,120,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-239,Northeast & Mid-Atlantic,New York,NY,130,unconfirmed,,False,True,True,250.0,550.0,True,False,False,False,aquamation;individual_cremation;private_cremation,2026-12-10
+US-240,Northeast & Mid-Atlantic,New York,NY,132,unconfirmed,,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-241,Northeast & Mid-Atlantic,New York,NY,135,unconfirmed,,False,False,True,110.0,225.0,True,False,False,False,private_cremation,2026-12-10
+US-242,Northeast & Mid-Atlantic,New York,NY,137,corporate,Pet Passages (Franchise),False,False,True,255.0,345.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-243,Northeast & Mid-Atlantic,New York,NY,139,independent,,True,False,False,,,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-244,Northeast & Mid-Atlantic,New York,NY,142,independent,,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-245,Northeast & Mid-Atlantic,New York,NY,142,corporate,Gateway Services,True,False,False,,,True,False,True,True,individual_cremation;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-246,Northeast & Mid-Atlantic,New York,NY,144,unconfirmed,,True,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-247,Northeast & Mid-Atlantic,New York,NY,145,corporate,Pet Passages (Franchise),False,True,True,245.0,335.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation,2026-12-10
+US-248,Northeast & Mid-Atlantic,New York,NY,148,unconfirmed,,False,True,True,115.0,200.0,False,False,False,False,aquamation;individual_cremation,2026-12-10
+US-249,Midwest,Ohio,OH,430,corporate,Faithful Companion,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-250,Midwest,Ohio,OH,430,independent,,False,False,True,225.0,355.0,True,True,False,True,home_pickup;individual_cremation;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-251,Midwest,Ohio,OH,430,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation;viewing_room,2026-12-10
+US-252,Midwest,Ohio,OH,430,corporate,Resting Rainbow,True,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-253,Midwest,Ohio,OH,432,independent,,False,False,True,125.0,230.0,True,False,True,False,private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-254,Midwest,Ohio,OH,435,independent,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation;same_day,2026-12-10
+US-255,Midwest,Ohio,OH,440,corporate,Faithful Companion,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-256,Midwest,Ohio,OH,441,unconfirmed,,False,False,True,165.0,315.0,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-257,Midwest,Ohio,OH,441,independent,,False,False,True,100.0,400.0,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-258,Midwest,Ohio,OH,442,unconfirmed,,False,False,False,,,True,True,False,False,home_pickup;individual_cremation;private_cremation;same_day;viewing_room,2026-12-10
+US-259,Midwest,Ohio,OH,444,unconfirmed,,False,False,True,100.0,275.0,True,True,False,True,home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-260,Midwest,Ohio,OH,450,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-261,Midwest,Ohio,OH,451,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-262,Midwest,Ohio,OH,452,unconfirmed,,False,False,True,250.0,475.0,True,False,False,False,private_cremation;viewing_room,2026-12-10
+US-263,Midwest,Ohio,OH,456,independent,,False,True,True,175.0,275.0,True,False,False,False,aquamation;private_cremation,2026-12-10
+US-264,West & Southwest,Oklahoma,OK,730,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-265,West & Southwest,Oklahoma,OK,731,independent,,False,True,True,195.0,995.0,True,False,False,False,aquamation;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-266,West & Southwest,Oklahoma,OK,731,corporate,Pet Passages (Franchise),False,False,True,170.0,370.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-267,West & Southwest,Oklahoma,OK,741,unconfirmed,,False,False,True,140.0,220.0,True,True,True,False,home_pickup;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-268,West & Southwest,Oklahoma,OK,741,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-269,West & Southwest,Oregon,OR,971,independent,,False,False,True,120.0,425.0,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-270,West & Southwest,Oregon,OR,972,unconfirmed,,False,False,False,,,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-271,West & Southwest,Oregon,OR,972,independent,,False,False,False,,,True,False,True,True,pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-272,West & Southwest,Oregon,OR,972,unconfirmed,,False,False,False,,,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-273,West & Southwest,Oregon,OR,972,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-274,West & Southwest,Oregon,OR,975,unconfirmed,,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-275,Northeast & Mid-Atlantic,Pennsylvania,PA,150,unconfirmed,,False,False,False,,,False,False,False,False,,2026-12-10
+US-276,Northeast & Mid-Atlantic,Pennsylvania,PA,152,unconfirmed,,False,True,False,,,True,True,False,False,aquamation;home_pickup;private_cremation,2026-12-10
+US-277,Northeast & Mid-Atlantic,Pennsylvania,PA,152,unconfirmed,,False,False,True,175.0,250.0,True,False,False,False,private_cremation;same_day,2026-12-10
+US-278,Northeast & Mid-Atlantic,Pennsylvania,PA,165,unconfirmed,,False,False,True,100.0,250.0,True,False,False,False,private_cremation,2026-12-10
+US-279,Northeast & Mid-Atlantic,Pennsylvania,PA,171,unconfirmed,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-280,Northeast & Mid-Atlantic,Pennsylvania,PA,172,independent,,True,True,False,,,True,False,False,True,aquamation;individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-281,Northeast & Mid-Atlantic,Pennsylvania,PA,175,independent,,True,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-282,Northeast & Mid-Atlantic,Pennsylvania,PA,180,independent,,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-283,Northeast & Mid-Atlantic,Pennsylvania,PA,189,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-284,Northeast & Mid-Atlantic,Pennsylvania,PA,190,unconfirmed,,True,True,False,,,False,False,False,True,aquamation;pet_cemetery;viewing_room,2026-12-10
+US-285,Northeast & Mid-Atlantic,Pennsylvania,PA,190,corporate,Pet Passages (Franchise),False,False,True,260.0,350.0,True,True,False,False,home_pickup;individual_cremation;private_cremation,2026-12-10
+US-286,Northeast & Mid-Atlantic,Pennsylvania,PA,193,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-287,Northeast & Mid-Atlantic,Pennsylvania,PA,195,independent,,False,False,False,,,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-288,Northeast & Mid-Atlantic,Rhode Island,RI,028,unconfirmed,,False,False,True,195.0,320.0,True,False,False,False,private_cremation,2026-12-10
+US-289,Northeast & Mid-Atlantic,Rhode Island,RI,029,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-290,Northeast & Mid-Atlantic,Rhode Island,RI,029,unconfirmed,,False,True,True,199.0,389.0,True,True,False,False,aquamation;home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-291,Northeast & Mid-Atlantic,Rhode Island,RI,029,unconfirmed,,False,True,True,225.0,375.0,True,False,False,False,aquamation;individual_cremation;private_cremation,2026-12-10
+US-292,Southeast,South Carolina,SC,290,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-293,Southeast,South Carolina,SC,290,unconfirmed,,False,False,True,125.0,375.0,True,False,True,True,individual_cremation;pet_cemetery;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-294,Southeast,South Carolina,SC,291,unconfirmed,,False,False,True,200.0,250.0,False,False,False,False,,2026-12-10
+US-295,Southeast,South Carolina,SC,294,independent,,False,False,False,,,False,False,False,False,,2026-12-10
+US-296,Southeast,South Carolina,SC,294,unconfirmed,,False,False,True,142.0,331.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-297,Southeast,South Carolina,SC,294,independent,,False,True,False,,,False,False,False,False,aquamation,2026-12-10
+US-298,Southeast,South Carolina,SC,296,corporate,Gateway Services,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-299,Southeast,South Carolina,SC,296,independent,,False,True,False,,,False,False,False,False,aquamation,2026-12-10
+US-300,Southeast,South Carolina,SC,297,independent,,False,True,False,,,True,True,False,False,aquamation;home_pickup;private_cremation,2026-12-10
+US-301,Southeast,South Carolina,SC,298,independent,,False,False,True,180.0,330.0,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-302,Midwest,South Dakota,SD,570,independent,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-303,Midwest,South Dakota,SD,570,unconfirmed,,False,False,True,170.0,270.0,True,False,False,True,pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-304,Midwest,South Dakota,SD,571,independent,,False,False,True,150.0,250.0,False,False,False,False,individual_cremation,2026-12-10
+US-305,Midwest,South Dakota,SD,577,unconfirmed,,False,False,True,120.0,420.0,True,False,False,False,individual_cremation;private_cremation;same_day;viewing_room,2026-12-10
+US-306,Midwest,South Dakota,SD,577,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-307,Southeast,Tennessee,TN,371,independent,,False,False,False,,,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-308,Southeast,Tennessee,TN,371,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation;same_day,2026-12-10
+US-309,Southeast,Tennessee,TN,372,corporate,Faithful Companion,False,False,False,,,False,False,False,False,viewing_room,2026-12-10
+US-310,Southeast,Tennessee,TN,372,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-311,Southeast,Tennessee,TN,373,unconfirmed,,False,True,True,150.0,300.0,False,False,False,False,aquamation;individual_cremation,2026-12-10
+US-312,Southeast,Tennessee,TN,373,unconfirmed,,False,False,True,185.0,395.0,False,False,False,False,individual_cremation,2026-12-10
+US-313,Southeast,Tennessee,TN,379,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-314,Southeast,Tennessee,TN,379,independent,,False,False,False,,,True,True,False,True,home_pickup;pet_cemetery;private_cremation;same_day;viewing_room,2026-12-10
+US-315,Southeast,Tennessee,TN,381,corporate,Gateway Services,False,False,False,,,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-316,West & Southwest,Texas,TX,750,corporate,Pet Passages (Franchise),False,False,True,150.0,360.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-317,West & Southwest,Texas,TX,760,unconfirmed,,False,False,False,,,False,True,False,False,home_pickup,2026-12-10
+US-318,West & Southwest,Texas,TX,760,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-319,West & Southwest,Texas,TX,760,unconfirmed,,False,True,False,,,True,False,False,False,aquamation;private_cremation,2026-12-10
+US-320,West & Southwest,Texas,TX,761,independent,,False,True,False,,,False,False,False,True,aquamation;pet_cemetery,2026-12-10
+US-321,West & Southwest,Texas,TX,761,independent,,False,False,True,170.0,470.0,True,False,False,False,individual_cremation;private_cremation;viewing_room,2026-12-10
+US-322,West & Southwest,Texas,TX,770,unconfirmed,,False,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-323,West & Southwest,Texas,TX,781,independent,,False,True,True,150.0,575.0,True,False,False,False,aquamation;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-324,West & Southwest,Texas,TX,782,independent,,False,False,True,250.0,450.0,True,True,False,False,home_pickup;private_cremation;same_day,2026-12-10
+US-325,West & Southwest,Texas,TX,786,corporate,Pet Passages (Franchise),False,False,True,170.0,360.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-326,West & Southwest,Texas,TX,787,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;individual_cremation;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-327,West & Southwest,Texas,TX,794,unconfirmed,,False,False,True,85.0,240.0,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-328,West & Southwest,Texas,TX,794,independent,,True,False,False,,,True,True,False,False,home_pickup;private_cremation,2026-12-10
+US-329,West & Southwest,Utah,UT,840,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-330,West & Southwest,Utah,UT,840,corporate,Pet Passages (Franchise),False,False,True,130.0,320.0,True,True,False,False,home_pickup;individual_cremation;private_cremation;viewing_room,2026-12-10
+US-331,West & Southwest,Utah,UT,841,unconfirmed,,False,False,True,150.0,375.0,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-332,West & Southwest,Utah,UT,841,independent,,False,False,True,130.0,650.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-333,West & Southwest,Utah,UT,844,unconfirmed,,False,False,True,115.0,395.0,True,True,False,True,home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-334,West & Southwest,Utah,UT,847,unconfirmed,,False,False,True,95.0,295.0,True,True,True,False,home_pickup;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-335,Northeast & Mid-Atlantic,Virginia,VA,201,unconfirmed,,False,False,True,189.0,300.0,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-336,Northeast & Mid-Atlantic,Virginia,VA,201,unconfirmed,,True,False,False,,,False,False,False,False,,2026-12-10
+US-337,Northeast & Mid-Atlantic,Virginia,VA,226,unconfirmed,,False,False,False,,,False,False,False,True,pet_cemetery,2026-12-10
+US-338,Northeast & Mid-Atlantic,Virginia,VA,230,independent,,False,False,False,,,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-339,Northeast & Mid-Atlantic,Virginia,VA,231,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-340,Northeast & Mid-Atlantic,Virginia,VA,231,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-341,Northeast & Mid-Atlantic,Virginia,VA,232,corporate,Pet Meadow / Anima Care,True,True,False,,,True,True,False,True,aquamation;home_pickup;pet_cemetery;private_cremation;viewing_room,2026-12-10
+US-342,Northeast & Mid-Atlantic,Virginia,VA,233,unconfirmed,,False,False,True,150.0,350.0,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-343,Northeast & Mid-Atlantic,Virginia,VA,234,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-344,Northeast & Mid-Atlantic,Virginia,VA,240,unconfirmed,,True,False,True,110.0,555.0,True,True,False,True,home_pickup;pet_cemetery;private_cremation,2026-12-10
+US-345,Northeast & Mid-Atlantic,Virginia,VA,241,independent,,False,False,False,,,False,False,False,False,,2026-12-10
+US-346,Northeast & Mid-Atlantic,Virginia,VA,244,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-347,Northeast & Mid-Atlantic,Vermont,VT,054,unconfirmed,,False,False,False,,,False,False,False,False,,2026-12-10
+US-348,Northeast & Mid-Atlantic,Vermont,VT,054,unconfirmed,,False,False,True,304.0,381.0,True,True,True,True,home_pickup;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-349,Northeast & Mid-Atlantic,Vermont,VT,056,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-350,West & Southwest,Washington,WA,980,independent,,False,False,False,,,True,False,False,False,individual_cremation;private_cremation;same_day,2026-12-10
+US-351,West & Southwest,Washington,WA,981,independent,,False,True,True,375.0,920.0,True,False,True,False,aquamation;individual_cremation;private_cremation;viewing_room;witnessed_cremation,2026-12-10
+US-352,West & Southwest,Washington,WA,984,unconfirmed,,True,False,True,180.0,515.0,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-353,West & Southwest,Washington,WA,985,independent,,False,False,True,75.0,350.0,True,False,False,True,individual_cremation;pet_cemetery;private_cremation,2026-12-10
+US-354,West & Southwest,Washington,WA,986,independent,,False,True,True,150.0,355.0,True,True,False,False,aquamation;home_pickup;private_cremation,2026-12-10
+US-355,West & Southwest,Washington,WA,990,corporate,Gateway Services,True,False,False,,,True,False,True,False,individual_cremation;private_cremation;witnessed_cremation,2026-12-10
+US-356,West & Southwest,Washington,WA,992,independent,,False,False,False,,,True,True,True,False,home_pickup;private_cremation;same_day;witnessed_cremation,2026-12-10
+US-357,Midwest,Wisconsin,WI,531,independent,,False,False,False,,,False,False,False,True,individual_cremation;pet_cemetery,2026-12-10
+US-358,Midwest,Wisconsin,WI,532,unconfirmed,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation;same_day;viewing_room,2026-12-10
+US-359,Midwest,Wisconsin,WI,537,independent,,False,False,True,215.0,215.0,True,False,False,False,private_cremation,2026-12-10
+US-360,Midwest,Wisconsin,WI,537,corporate,Gateway Services,True,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-361,Midwest,Wisconsin,WI,541,independent,,False,False,False,,,True,True,True,True,home_pickup;pet_cemetery;private_cremation;witnessed_cremation,2026-12-10
+US-362,Midwest,Wisconsin,WI,541,unconfirmed,,False,False,True,110.0,425.0,False,True,True,True,home_pickup;individual_cremation;pet_cemetery;witnessed_cremation,2026-12-10
+US-363,Midwest,Wisconsin,WI,543,independent,,True,False,False,,,True,False,False,False,private_cremation;viewing_room,2026-12-10
+US-364,Midwest,Wisconsin,WI,544,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-365,Midwest,Wisconsin,WI,544,independent,,False,False,False,,,True,False,False,True,pet_cemetery;private_cremation,2026-12-10
+US-366,Midwest,Wisconsin,WI,546,unconfirmed,,False,False,False,,,False,False,False,False,individual_cremation,2026-12-10
+US-367,Midwest,Wisconsin,WI,547,independent,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-368,Southeast,West Virginia,WV,251,unconfirmed,,False,False,True,60.0,197.0,False,False,False,True,pet_cemetery;viewing_room,2026-12-10
+US-369,Southeast,West Virginia,WV,254,corporate,Gateway Services,False,False,False,,,True,False,False,False,individual_cremation;private_cremation,2026-12-10
+US-370,Southeast,West Virginia,WV,254,unconfirmed,,False,False,False,,,True,False,False,False,private_cremation,2026-12-10
+US-371,Southeast,West Virginia,WV,260,unconfirmed,,False,False,False,,,False,False,False,False,,2026-12-10
+US-372,Southeast,West Virginia,WV,261,unconfirmed,,False,False,True,160.0,235.0,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-373,Southeast,West Virginia,WV,265,unconfirmed,,False,False,False,,,False,True,False,False,home_pickup;individual_cremation,2026-12-10
+US-374,West & Southwest,Wyoming,WY,820,independent,,False,False,False,,,False,False,False,False,,2026-12-10
+US-375,West & Southwest,Wyoming,WY,824,unconfirmed,,False,True,True,127.5,185.5,False,False,False,True,aquamation;pet_cemetery,2026-12-10
+US-376,West & Southwest,Wyoming,WY,824,unconfirmed,,False,False,True,125.0,175.0,False,True,False,False,home_pickup,2026-12-10

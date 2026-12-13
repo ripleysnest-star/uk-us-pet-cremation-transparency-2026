@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 650" width="1040" height="650" role="img" aria-labelledby="burial-title burial-desc">
+  <title id="burial-title">Domestic Pet Burial: Minimum Soil Cover, Water-Table Clearance, and Watercourse Setback</title>
+  <desc id="burial-desc">Cross-section diagram illustrating recommended domestic pet burial depth (0.6 to 1.2 m / 2 to 4 ft soil cover), biodegradable wrapping, minimum 1.0 m unsaturated soil clearance above the highest seasonal water table, and horizontal setback distances from ditches, streams, and drinking-water wells.</desc>
+  <style>
+    text { font-family: "DejaVu Sans", "Liberation Sans", Arial, Helvetica, sans-serif; }
+  </style>
+
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1F281A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2A617A"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#32502E"/>
+    </marker>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2F6F4"/>
+      <stop offset="100%" stop-color="#FAFCFA"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C7E0EC"/>
+      <stop offset="100%" stop-color="#9BC3D8"/>
+    </linearGradient>
+    <pattern id="soilDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="1.0" fill="#8C775E" opacity="0.28"/>
+      <circle cx="13" cy="11" r="1.2" fill="#746049" opacity="0.22"/>
+      <circle cx="9" cy="16" r="0.9" fill="#8C775E" opacity="0.24"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="0" y="0" width="1040" height="650" fill="#FCFBF8"/>
+  <rect x="14" y="14" width="1012" height="622" rx="6" fill="#FFFFFF" stroke="#D5DBD2" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="520" y="46" text-anchor="middle" font-size="19.5" font-weight="700" fill="#1F281A">Domestic Pet Burial: Depth, Water-Table Clearance &amp; Watercourse Setback</text>
+  <text x="520" y="67" text-anchor="middle" font-size="12.5" fill="#4B5745">Schematic soil cross-section comparing UK groundwater protection guidance and typical US municipal recommendations (not to scale)</text>
+
+  <!-- Cross-section viewport box: x=42..998, y=88..470 -->
+  <g>
+    <!-- Sky area -->
+    <rect x="42" y="88" width="956" height="104" fill="url(#skyGrad)"/>
+
+    <!-- Topsoil layer (y=192 to 232, sloping down to stream bank at x=815) -->
+    <path d="M 42 192 L 775 192 Q 815 192 848 228 L 948 228 Q 966 205 998 196 L 998 240 L 42 240 Z" fill="#C4B094"/>
+
+    <!-- Subsoil / unsaturated zone (y=240 to 396) -->
+    <rect x="42" y="240" width="956" height="156" fill="#DDD0BC"/>
+    <rect x="42" y="240" width="956" height="156" fill="url(#soilDots)"/>
+
+    <!-- Saturated groundwater zone (y=396 to 470) -->
+    <rect x="42" y="396" width="956" height="74" fill="url(#waterGrad)"/>
+    <line x1="42" y1="396" x2="998" y2="396" stroke="#2A617A" stroke-width="2.2" stroke-dasharray="8,5"/>
+
+    <!-- Surface Watercourse / Stream channel on right -->
+    <path d="M 818 206 Q 842 238 896 238 Q 950 238 972 206 Z" fill="#7EB4CE" stroke="#2A617A" stroke-width="1.4"/>
+    <line x1="836" y1="215" x2="880" y2="215" stroke="#EAF4F8" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="896" y1="224" x2="940" y2="224" stroke="#EAF4F8" stroke-width="1.4" stroke-linecap="round"/>
+
+    <!-- Grass surface line -->
+    <path d="M 42 192 L 775 192 Q 802 192 818 206" fill="none" stroke="#4D6B44" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 972 206 Q 984 196 998 196" fill="none" stroke="#4D6B44" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Simple stylized garden tree / shrub left of grave -->
+    <rect x="112" y="150" width="9" height="42" rx="2" fill="#7D6249"/>
+    <circle cx="116" cy="134" r="24" fill="#6D8662"/>
+    <circle cx="101" cy="144" r="16" fill="#5A7450"/>
+    <circle cx="131" cy="145" r="15" fill="#7F9873"/>
+
+    <!-- Simple garden marker stone / pot above grave (prevents scavenging) -->
+    <path d="M 272 192 L 278 175 Q 294 171 310 175 L 316 192 Z" fill="#A9AEA7" stroke="#5E675C" stroke-width="1.3"/>
+    <text x="294" y="164" text-anchor="middle" font-size="10.5" fill="#3B4735">Garden stone / shrub</text>
+
+    <!-- Excavated backfill column (subtle outline above burial zone) -->
+    <rect x="234" y="194" width="120" height="86" fill="#C9B69A" fill-opacity="0.55" stroke="#8C775E" stroke-width="1.1" stroke-dasharray="4,3"/>
+
+    <!-- Burial Chamber / Biodegradable Wrap Zone (y=280 to 316) -->
+    <rect x="234" y="280" width="120" height="36" rx="14" fill="#F5F0E4" stroke="#3F5537" stroke-width="2"/>
+    <text x="294" y="296" text-anchor="middle" font-size="10.8" font-weight="700" fill="#1F281A">Burial Zone</text>
+    <text x="294" y="310" text-anchor="middle" font-size="9.5" fill="#3F5537">Natural fibre wrap only</text>
+
+    <!-- DIMENSION 1: Soil Cover Depth (y=192 to 280) on left side of pit -->
+    <line x1="205" y1="192" x2="232" y2="192" stroke="#1F281A" stroke-width="1"/>
+    <line x1="205" y1="280" x2="232" y2="280" stroke="#1F281A" stroke-width="1"/>
+    <line x1="214" y1="196" x2="214" y2="276" stroke="#1F281A" stroke-width="1.6" marker-start="url(#arr-dark)" marker-end="url(#arr-dark)"/>
+    <rect x="52" y="206" width="152" height="58" rx="4" fill="#FFFFFF" fill-opacity="0.95" stroke="#9AA596" stroke-width="1"/>
+    <text x="61" y="223" font-size="11" font-weight="700" fill="#1F281A">Soil Cover Depth</text>
+    <text x="61" y="238" font-size="10.3" fill="#2A3426">UK: ~0.9–1.2 m (3–4 ft)</text>
+    <text x="61" y="253" font-size="10.3" fill="#2A3426">US: 2–4 ft (0.6–1.2 m)</text>
+
+    <!-- DIMENSION 2: Water-Table Clearance (y=316 to 396) directly under burial zone -->
+    <line x1="294" y1="320" x2="294" y2="392" stroke="#2A617A" stroke-width="2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)"/>
+    <rect x="316" y="330" width="292" height="52" rx="4" fill="#FFFFFF" fill-opacity="0.96" stroke="#2A617A" stroke-width="1.2"/>
+    <text x="326" y="348" font-size="11.5" font-weight="700" fill="#1E4A5E">Minimum Water-Table Clearance: ≥ 1.0 m (3.3 ft)</text>
+    <text x="326" y="364" font-size="10.3" fill="#304854">Unsaturated soil buffer above highest seasonal groundwater</text>
+    <text x="326" y="376" font-size="9.5" fill="#4E6673">(UK Environment Agency groundwater protection principle)</text>
+
+    <!-- DIMENSION 3: Horizontal Watercourse Setback (x=354 to 818, y=132) -->
+    <line x1="354" y1="122" x2="354" y2="192" stroke="#32502E" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="818" y1="122" x2="818" y2="204" stroke="#32502E" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="359" y1="134" x2="813" y2="134" stroke="#32502E" stroke-width="2" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+    <rect x="436" y="102" width="302" height="58" rx="4" fill="#FFFFFF" fill-opacity="0.97" stroke="#32502E" stroke-width="1.2"/>
+    <text x="587" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1F281A">Horizontal Setback from Water &amp; Wells</text>
+    <text x="587" y="135" text-anchor="middle" font-size="10.3" fill="#2F4A2C">Ditches &amp; streams: ≥ 10 m (UK) · ≥ 50 ft (typical US)</text>
+    <text x="587" y="150" text-anchor="middle" font-size="10.3" fill="#2F4A2C">Drinking-water wells/springs: ≥ 50 m (UK) · ≥ 150 ft (US)</text>
+
+    <!-- Labels for Soil & Water Strata -->
+    <text x="896" y="188" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E4A5E">Stream / Ditch /</text>
+    <text x="896" y="201" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E4A5E">Watercourse</text>
+
+    <text x="665" y="218" font-size="10.8" font-weight="700" fill="#4F4030">Topsoil / Root Zone</text>
+    <text x="665" y="274" font-size="10.8" font-weight="700" fill="#5A4B3A">Unsaturated Subsoil</text>
+    <text x="665" y="290" font-size="9.8" fill="#6E5F4D">(Avoid underground pipes &amp; cables)</text>
+
+    <text x="665" y="424" font-size="11.5" font-weight="700" fill="#183C4D">Highest Seasonal Water Table (Groundwater)</text>
+    <text x="665" y="442" font-size="10" fill="#244E63">Burial must remain above standing water and flood-prone soil</text>
+
+    <!-- Cross-section border -->
+    <rect x="42" y="88" width="956" height="382" fill="none" stroke="#8F998B" stroke-width="1.3"/>
+  </g>
+
+  <!-- Two-Column Summary Guidance Strip -->
+  <g transform="translate(42, 486)">
+    <!-- UK Box -->
+    <rect x="0" y="0" width="468" height="106" rx="5" fill="#F6F8F5" stroke="#BFCAC0" stroke-width="1.1"/>
+    <text x="14" y="22" font-size="12" font-weight="700" fill="#1F281A">United Kingdom Guidance (Environment Agency / RSPCA)</text>
+    <text x="14" y="41" font-size="10.5" fill="#2E3A29">• Permitted for domestic pets on land you own (tenants need landlord permission).</text>
+    <text x="14" y="58" font-size="10.5" fill="#2E3A29">• Recommended depth ~0.9–1.2 m (3–4 ft) with natural biodegradable wrap only.</text>
+    <text x="14" y="75" font-size="10.5" fill="#2E3A29">• Keep ≥ 1 m above groundwater and away from streams, drains, cables &amp; pipes.</text>
+    <text x="14" y="92" font-size="10.5" fill="#2E3A29">• Never bury in public parks, woodlands, or on land prone to flooding.</text>
+
+    <!-- US Box -->
+    <rect x="488" y="0" width="468" height="106" rx="5" fill="#F6F8F5" stroke="#BFCAC0" stroke-width="1.1"/>
+    <text x="502" y="22" font-size="12" font-weight="700" fill="#1F281A">United States Guidance (Municipal / State Rules Vary)</text>
+    <text x="502" y="41" font-size="10.5" fill="#2E3A29">• Regulated by city, county &amp; HOA; some cities allow pet cemeteries only.</text>
+    <text x="502" y="58" font-size="10.5" fill="#2E3A29">• Typical soil cover is 2–4 ft (0.6–1.2 m); US FWS cites 3–4 ft above remains.</text>
+    <text x="502" y="75" font-size="10.5" fill="#2E3A29">• Call 811 before digging to locate buried utilities; use natural wrap, no plastic.</text>
+    <text x="502" y="92" font-size="10.5" fill="#2E3A29">• Keep clear of creeks, wells, septic drain fields &amp; property boundaries.</text>
+  </g>
+
+  <!-- Neutral Footnote -->
+  <text x="42" y="618" font-size="10.5" fill="#63705D">Educational diagram for general reference only — always verify local council, state, or municipal bylaws before burial. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).</text>
+</svg>
