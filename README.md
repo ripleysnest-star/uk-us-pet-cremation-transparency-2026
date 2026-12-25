@@ -24,11 +24,11 @@ Every provider website in the underlying directory was verified live (`HTTP 200`
 | Market | Audited Sites | Publish Prices Online | Hide Prices Online | Median Published Range |
 |---|---:|---:|---:|---|
 | **Combined (UK + US)** | 522 | 221 (42.3%) | 301 (57.7%) |, |
-| **United Kingdom** | 146 | 85 (58.2%) | 61 (41.8%) | £105–£324 GBP |
-| **United States** | 376 | 136 (36.2%) | 240 (63.8%) | $170–$349.50 USD |
+| **United Kingdom** | 146 | 85 (58.2%) | 61 (41.8%) | £105 to £324 GBP |
+| **United States** | 376 | 136 (36.2%) | 240 (63.8%) | $170 to $349.50 USD |
 
-- **UK ownership contrast:** Confirmed UK independents publish prices on **63.0%** of sites (58/92, median £100–£320), while UK corporate groups publish on **44.4%** (12/27), split sharply between VetPartners / PCS (**0/15**, 0%) versus Funecap / Anima Care (**7/7**, 100%) and IVC Evidensia / CPC / Petrest (**5/5**, 100%).
-- **US ownership contrast:** Non-corporate US local providers publish prices on **43.8%** of sites (117/267, median $169–$350), while corporate chains publish on **17.4%** (19/109). Four major US corporate chains publish **0 / 90** price lists online (Gateway Services 0/63, Pet Meadow / Anima Care 0/11, Faithful Companion 0/11, Resting Rainbow 0/5), whereas Pet Passages franchises publish **19 / 19** (100%).
+- **UK ownership contrast:** Confirmed UK independents publish prices on **63.0%** of sites (58/92, median £100 to £320), while UK corporate groups publish on **44.4%** (12/27), split sharply between VetPartners / PCS (**0/15**, 0%) versus Funecap / Anima Care (**7/7**, 100%) and IVC Evidensia / CPC / Petrest (**5/5**, 100%).
+- **US ownership contrast:** Non-corporate US local providers publish prices on **43.8%** of sites (117/267, median $169 to $350), while corporate chains publish on **17.4%** (19/109). Four major US corporate chains publish **0 / 90** price lists online (Gateway Services 0/63, Pet Meadow / Anima Care 0/11, Faithful Companion 0/11, Resting Rainbow 0/5), whereas Pet Passages franchises publish **19 / 19** (100%).
 - **US Aquamation adoption:** **75 of 376** audited US providers (**19.9%**) publicly offer Aquamation (alkaline hydrolysis), highest in the West & Southwest (**26.6%**, 25/94).
 
 ---
